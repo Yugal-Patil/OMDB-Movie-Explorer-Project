@@ -1,0 +1,9 @@
+{
+  "name": "omdb-movie-explorer-root",
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "start-server": "cd server && node src/app.js",
+    "start-client": "cd client && npm run dev"
+  }
+}
